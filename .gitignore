@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.apk
+*.aab
+report.json
+*.log
+.venv/
